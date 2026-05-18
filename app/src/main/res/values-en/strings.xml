@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">TechBooks</string>
+    <string name="hint_codigo">Code</string>
+    <string name="hint_titulo">Title</string>
+    <string name="hint_autor">Author</string>
+    <string name="hint_precio">Price</string>
+    <string name="btn_mostrar">Show Information</string>
+    <string name="btn_limpiar">Clear</string>
+    <string name="btn_salir_app">Exit Interface</string>
+    <string name="menu_nuevo">New</string>
+    <string name="menu_informacion">Information</string>
+    <string name="menu_salir">Exit</string>
+    <string name="ctx_cambiar_color">Change color</string>
+    <string name="ctx_limpiar_texto">Clear text</string>
+    <string name="ctx_mostrar_mensaje">Show message</string>
+    <string name="student_info">TechBooks Partial\nDeveloped by student.</string>
+    <string name="toast_message">Message from context menu</string>
+    <string name="btn_es">ES</string>
+    <string name="btn_en">EN</string>
+</resources>
